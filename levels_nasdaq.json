@@ -1,33 +1,33 @@
 {
   "sample": false,
-  "analyzed_at": "2026-12-01T12:04:51+03:00",
-  "analyzed_at_utc": "2026-12-01T09:04:51+00:00",
+  "analyzed_at": "2026-12-01T12:06:05+03:00",
+  "analyzed_at_utc": "2026-12-01T09:06:05+00:00",
   "spot_source": "hyperliquid-xyz:XYZ100",
-  "gld_ratio": 41.2292,
+  "gld_ratio": 41.2444,
   "gld_spot": 658.15,
-  "spot_at_analysis": 27135.0,
-  "atm_iv": 2.3958,
-  "expected_move_1sd": 4095.17,
+  "spot_at_analysis": 27145.0,
+  "atm_iv": 2.2452,
+  "expected_move_1sd": 3839.2,
   "call_wall": {
-    "price": 34467.61,
+    "price": 34480.31,
     "open_interest": 52,
     "gex": 5348.0
   },
   "put_wall": {
-    "price": 9061.35,
+    "price": 9064.69,
     "open_interest": 0,
     "gex": 0.0
   },
-  "gamma_flip": 28491.75,
+  "gamma_flip": 28502.25,
   "resistances": [
     {
-      "price": 31230.17,
+      "price": 30984.2,
       "score": 22.5,
       "open_interest": 0,
       "gex": 0.0
     },
     {
-      "price": 35325.34,
+      "price": 34823.41,
       "score": 72.7,
       "open_interest": 15,
       "gex": 1194.0
@@ -35,14 +35,14 @@
   ],
   "supports": [
     {
-      "price": 23039.83,
-      "score": 22.5,
+      "price": 23305.8,
+      "score": 18.1,
       "open_interest": 0,
       "gex": 0.0
     },
     {
-      "price": 18944.66,
-      "score": 27.4,
+      "price": 19466.59,
+      "score": 18.6,
       "open_interest": 0,
       "gex": 0.0
     }
@@ -52,160 +52,160 @@
   "gex_strikes": [],
   "peak_gex": {
     "front": {
-      "price": 19368.65,
+      "price": 19375.79,
       "net_gex": 152455.0
     },
     "all": {
-      "price": 19368.65,
+      "price": 19375.79,
       "net_gex": 152455.0
     }
   },
   "iv_wall_above": {
     "front": null,
     "all": {
-      "price": 34467.61,
+      "price": 34480.31,
       "vega_exposure": 137.0
     }
   },
   "iv_wall_below": {
     "front": {
-      "price": 20605.53,
+      "price": 20613.12,
       "vega_exposure": 13098.0
     },
     "all": {
-      "price": 20605.53,
+      "price": 20613.12,
       "vega_exposure": 13098.0
     }
   },
   "top_front": [
     {
       "rank": 1,
-      "price": 19368.65,
+      "price": 19375.79,
       "net_gex": 152455.0
     },
     {
       "rank": 2,
-      "price": 20605.53,
+      "price": 20613.12,
       "net_gex": 125258.0
     },
     {
       "rank": 3,
-      "price": 21636.26,
-      "net_gex": 99759.0
-    },
-    {
-      "rank": 4,
-      "price": 18956.36,
+      "price": 18963.35,
       "net_gex": 66035.0
     },
     {
-      "rank": 5,
-      "price": 19780.95,
+      "rank": 4,
+      "price": 19788.24,
       "net_gex": 44221.0
     },
     {
-      "rank": 6,
-      "price": 17101.05,
+      "rank": 5,
+      "price": 17107.35,
       "net_gex": 20468.0
     },
     {
-      "rank": 7,
-      "price": 13802.71,
+      "rank": 6,
+      "price": 13807.8,
       "net_gex": 15936.0
     },
     {
-      "rank": 8,
-      "price": 12565.84,
+      "rank": 7,
+      "price": 12570.47,
       "net_gex": 14938.0
     },
     {
-      "rank": 9,
-      "price": 10504.38,
+      "rank": 8,
+      "price": 10508.25,
       "net_gex": 11935.0
     },
     {
+      "rank": 9,
+      "price": 12158.02,
+      "net_gex": 5960.0
+    },
+    {
       "rank": 10,
-      "price": 16276.46,
-      "net_gex": 11753.0
+      "price": 12982.91,
+      "net_gex": 5588.0
     }
   ],
   "top_next": [
     {
       "rank": 1,
-      "price": 34467.61,
+      "price": 34480.31,
       "net_gex": 5348.0
     },
     {
       "rank": 2,
-      "price": 34591.3,
+      "price": 34604.05,
       "net_gex": 2965.0
     },
     {
       "rank": 3,
-      "price": 38343.16,
+      "price": 38357.29,
       "net_gex": 1202.0
     },
     {
       "rank": 4,
-      "price": 34921.13,
+      "price": 34934.0,
       "net_gex": 1194.0
     },
     {
       "rank": 5,
-      "price": 31457.88,
+      "price": 31469.47,
       "net_gex": -1180.0
     }
   ],
   "top_all": [
     {
       "rank": 1,
-      "price": 19368.65,
+      "price": 19375.79,
       "net_gex": 152455.0
     },
     {
       "rank": 2,
-      "price": 20605.53,
+      "price": 20613.12,
       "net_gex": 125258.0
     },
     {
       "rank": 3,
-      "price": 21636.26,
-      "net_gex": 99759.0
-    },
-    {
-      "rank": 4,
-      "price": 18956.36,
+      "price": 18963.35,
       "net_gex": 66035.0
     },
     {
-      "rank": 5,
-      "price": 19780.95,
+      "rank": 4,
+      "price": 19788.24,
       "net_gex": 44221.0
     },
     {
-      "rank": 6,
-      "price": 17101.05,
+      "rank": 5,
+      "price": 17107.35,
       "net_gex": 20468.0
     },
     {
-      "rank": 7,
-      "price": 13802.71,
+      "rank": 6,
+      "price": 13807.8,
       "net_gex": 15936.0
     },
     {
-      "rank": 8,
-      "price": 12565.84,
+      "rank": 7,
+      "price": 12570.47,
       "net_gex": 14938.0
     },
     {
-      "rank": 9,
-      "price": 10504.38,
+      "rank": 8,
+      "price": 10508.25,
       "net_gex": 11935.0
     },
     {
+      "rank": 9,
+      "price": 12158.02,
+      "net_gex": 5960.0
+    },
+    {
       "rank": 10,
-      "price": 16276.46,
-      "net_gex": 11753.0
+      "price": 12982.91,
+      "net_gex": 5588.0
     }
   ],
   "asset": "NASDAQ",
